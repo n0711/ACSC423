@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab 8 - REST API</string>
+    <string name="first_post">First post</string>
+    <string name="all_posts">All posts</string>
+    <string name="loading">Loading posts...</string>
+    <string name="first_post_loaded">Post 1</string>
+    <string name="posts_loaded">%1$d posts loaded</string>
+    <string name="load_error">Could not load posts. Check your connection and try again.</string>
+</resources>
